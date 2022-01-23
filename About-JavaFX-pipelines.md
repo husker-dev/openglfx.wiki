@@ -25,8 +25,6 @@ It's good practice to set two or more pipelines - one of them may be not support
   | --------------------- | :-----------------: | :----------------: | :----------------:
   | Windows               | :x:*                | :heavy_check_mark: | :heavy_check_mark:
   | Linux (Unix)          | :heavy_check_mark:  | :x:                | :heavy_check_mark:
-  | MacOS                 | :heavy_check_mark:**| :x:                | :heavy_check_mark:
+  | MacOS                 | :heavy_check_mark:| :x:                | :heavy_check_mark:
 
 ```*``` - It may work (see instruction [here](https://github.com/husker-dev/openglfx/wiki/How-to-use-OpenGL-on-Windows))
-
-```**``` - Apple says that **OpenGL** will remove soon and proposes to use **Metal**
