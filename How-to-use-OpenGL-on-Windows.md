@@ -7,6 +7,7 @@ To use OpenGL rendering pipeline on Windows, you can use two ways:
 
 ## Use precompiled library
 You can download OpenGL pipeline extension for Windows [[Download]](https://github.com/husker-dev/openglfx/raw/master/libs/javafx.graphics.win-es2.jar) 
+> Compiled on JavaFX 16
 
 ## Compile OpenJFX sources by yourself
    - Build sources using [official instruction](https://wiki.openjdk.java.net/display/OpenJFX/Building+OpenJFX)
