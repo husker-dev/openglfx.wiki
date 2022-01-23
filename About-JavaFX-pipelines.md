@@ -1,7 +1,7 @@
 
 JavaFX adapts to each platform by choosing the best way to display content. This is called a ```pipeline```
 
-Currently only supports 3 pipelines:
+Currently it only supports 3 pipelines:
   - OpenGL
   - DirectX
   - Software
