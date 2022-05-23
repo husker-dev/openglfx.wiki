@@ -5,11 +5,13 @@ But you can force them to be included in the library.
 ---
 To use OpenGL rendering pipeline on Windows, you can use two ways:
 
-## Use precompiled library
-You can download OpenGL pipeline extension for Windows [[Download]](https://github.com/husker-dev/openglfx/raw/master/libs/javafx.graphics.win-es2.jar) 
-> Compiled on JavaFX 16
+1. ## Use precompiled library
+   > Compiled on JavaFX 16, may not work in future releases
 
-## Compile OpenJFX sources by yourself
+   - Download OpenGL extension for Windows [[Download]](https://github.com/husker-dev/openglfx/raw/master/libs/javafx.graphics.win-es2.jar) 
+   - Add file to the project as a default .jar library
+
+2. ## Compile OpenJFX sources by yourself
    - Build sources using [official instruction](https://wiki.openjdk.java.net/display/OpenJFX/Building+OpenJFX)
    - Change line in ```build.gradle``` 
 
